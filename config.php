@@ -1,8 +1,8 @@
 <?php
 $host = 'localhost';
 $dbname = 'secprog_webgacha';
-$user = 'reirei'; // Sesuaikan dengan user MariaDB kamu
-$pass = 'password123'; // Sesuaikan dengan password MariaDB kamu
+$user = 'root'; // Sesuaikan dengan user MariaDB kamu
+$pass = ''; // Sesuaikan dengan password MariaDB kamu
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname", $user, $pass);
